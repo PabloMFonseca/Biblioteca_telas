@@ -1,0 +1,87 @@
+html,body{
+    margin: 0;
+    height: 100%;
+}
+
+.tudo{
+    background-color: rgb(54, 11, 54);
+    min-height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+}
+
+.container{
+    background-color: black;
+    color: rgb(160, 137, 137);
+    margin: 200px;
+    width: 400px;
+    min-height: 500px;
+    border-radius: 10%;
+   text-align: center;
+   display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.botao{
+    color: hsl(0, 0%, 100%);
+    text-decoration: none;
+    background-color: hsl(0, 72%, 31%);
+    width: 200px;
+    height: 100px;
+    margin: 20px;
+    text-align: center;
+    align-content: center;
+ 
+}
+
+.botao:hover{
+    background-color:hsl(276, 94%, 57%);
+    color: black;
+}
+
+
+.caixa{
+    width: 200px;
+    height: 50px;
+    margin: 20px;
+    border-radius: 501px;
+}
+
+.but{
+margin: 40px;
+text-decoration: none;
+display: flex;
+flex-direction: column;
+color: rgb(0, 0, 0);
+background-color: rgb(255, 255, 255);
+border-radius: 40px;
+margin: 30px;
+
+
+}
+
+.info{
+    color: rgb(231, 216, 216);
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.caixa2{
+    width: 200px;
+    height: 30px;
+    margin: 20px;
+    border-radius: 501px;
+    
+}
+
+.info2{
+    color: rgb(231, 216, 216);
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}

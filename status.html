@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Status dos Empréstimos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="tudo">
+    <div class="container">
+      <h1>Status dos Empréstimos</h1>
+      <div>
+        <button onclick="carregar('Ativo')">Ativos</button>
+        <button onclick="carregar('Devolvido')">Devolvidos</button>
+        <button onclick="carregar('Atrasado')">Atrasados</button>
+      </div>
+      <div id="emprestimos"></div>
+    </div>
+  </div>
+  <script src="js/status.js"></script>
+</body>
+</html>

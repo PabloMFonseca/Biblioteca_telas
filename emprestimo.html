@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gerenciar Empréstimo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="tudo">
+    <div class="container">
+      <h1>Gerenciador de Empréstimo</h1>
+      <form class="emprestimo">
+        <p class="info">Data do Empréstimo</p>
+        <input class="caixa" id="dataEmprestimo" type="date" required />
+        <p class="info">Data da Devolução</p>
+        <input class="caixa" id="dataDevolucao" type="date" required />
+        <p class="info">ID do Usuário</p>
+        <input class="caixa" id="usuario" type="number" placeholder="ID do Usuário" required />
+        <p class="info">ID do Livro</p>
+        <input class="caixa" id="livro" type="number" placeholder="ID do Livro" required />
+        <button type="submit" class="but">Cadastrar Empréstimo</button>
+      </form>
+    </div>
+  </div>
+  <script src="js/emprestimo.js"></script>
+</body>
+</html>
